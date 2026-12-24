@@ -1,0 +1,57 @@
+# ---------------------------------------------------------------
+# Secrets and configuration
+# ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# TLS certificates and private keys
+certs/
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+
+# ---------------------------------------------------------------
+# WhatsApp session (gives full access to the WhatsApp account)
+# ---------------------------------------------------------------
+.wwebjs_auth/
+.wwebjs_cache/
+src/qr/
+
+# ---------------------------------------------------------------
+# Runtime data: contains personal data (names, phones, emails)
+# ---------------------------------------------------------------
+logs/
+data/
+tmp/
+*.log
+
+# Internal network report: only the cleaned copy in docs/ is kept
+/NETWORK_TROUBLESHOOTING_REPORT.md
+backups/**/NETWORK_TROUBLESHOOTING_REPORT.md
+
+# ---------------------------------------------------------------
+# Dependencies and build output
+# ---------------------------------------------------------------
+node_modules/
+node_modules.zip
+coverage/
+.npm/
+
+# ---------------------------------------------------------------
+# Editor and OS files
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local backups and leftover copies
+backups/
+*.bak
+*.backup
+* copy.js
